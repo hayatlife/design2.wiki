@@ -42,4 +42,20 @@ CharBid is a mobile application that supports charities by using a bidding syste
 •	The system shall send a confirmation E-mail to users to verify their identity.
 •	The system shall restrict users to view only their own orders.
 
+# Constraints
+1.Notification System Implement a notification system to keep users informed about the status of their listings, bids, and donations. This includes notifications for new bids, auction endings, and donation confirmations.
+
+2.Charity Verification: Establish a process to verify the authenticity and credibility of charities that will receive donations through the platform. This helps build trust among users and ensures their contributions are going to legitimate causes.
+
+# Actors/ Roles
+1. Donors/Sellers: These are individuals who list their unused or unwanted items on the CharBid platform for auction. They create listings, set starting bids, and manage their auctions.
+2. Bidders/Buyers: These are individuals who participate in auctions by placing bids on listed items. They engage in the bidding process and compete with other users to win items.
+3. Charity Supporters: Users who participate in auctions with the intention of supporting charities. They may bid on items specifically to contribute to a charitable cause.
+
+# Assumptions
+1. Community Support: It is assumed that CharBid will receive support and recognition from the local community for its efforts in promoting sustainability through item recycling and supporting local charities.
+2. Continuous Improvement: The CharBid team is assumed to be committed to continuously improving the platform based on user feedback and technological advancements to enhance user experience and maximize the impact on charitable causes.
+
+# Use case
+|col1|
 
