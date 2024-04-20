@@ -56,6 +56,9 @@ CharBid is a mobile application that supports charities by using a bidding syste
 1. Community Support: It is assumed that CharBid will receive support and recognition from the local community for its efforts in promoting sustainability through item recycling and supporting local charities.
 2. Continuous Improvement: The CharBid team is assumed to be committed to continuously improving the platform based on user feedback and technological advancements to enhance user experience and maximize the impact on charitable causes.
 
-# Use case
-|col1|
+# Initial Project Plan
+Define project objectives, scope, and success criteria.
+Conduct market research to understand user needs, competitor analysis, and charity partnerships.
+Formulate a project team with roles and responsibilities identified.
+Set up project communication channels and collaboration tools.
 
