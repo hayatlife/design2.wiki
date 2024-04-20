@@ -64,6 +64,9 @@ CharBid is a mobile application that supports charities by using a bidding syste
 
 
 # System constrains
+1. Mobile Platform Limitations: CharBid must adhere to the technical limitations and guidelines imposed by mobile platforms 
+2.  Network Connectivity: The application's functionality relies on a stable internet connection for users to list items, place bids, and complete transactions. It must handle scenarios of poor or intermittent connectivity gracefully.
+3. User Experience Constraints: The application's design and functionality should prioritize a seamless and intuitive user experience, minimizing complexity and friction in navigation, listing items, and participating in auctions.
 
 
 
