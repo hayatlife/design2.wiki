@@ -77,6 +77,6 @@ CharBid is a mobile application that supports charities by using a bidding syste
 
 
 
-# Use case daigram
+# Use case diagram
 ![use](https://github.com/hayatlife/Software-Development/blob/main/sdd2.png)
 
