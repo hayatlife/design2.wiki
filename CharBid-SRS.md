@@ -62,3 +62,18 @@ CharBid is a mobile application that supports charities by using a bidding syste
 5. Develop the CharBid mobile application according to the design and requirements specifications.
 6. Design the user interface (UI) and user experience (UX) of the mobile application.
 
+
+# System constrains
+
+
+
+
+
+
+
+
+
+
+# Use case daigram
+![use](https://github.com/hayatlife/Software-Development/blob/main/sdd2.png)
+
