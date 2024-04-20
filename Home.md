@@ -29,18 +29,6 @@ CharBid is a mobile application that supports charities by using a bidding syste
 11.	Categories:
 •	The system shall allow users to list in which category they would like to sell or buy items.
 
-# Non-Functional Requirements: 
-1.	Usability Requirements: 
-•	The systems user interface shall be elegant and simple to navigate.
-•	The system shall be responsive.
-2.	Reliability Requirements:
-•	The System shall be available 24/7.
-3.	Performance Requirements:
-•	The system shall keep a fast and consistent performance, especially with Heavy workload actions, such as doing electronically report.
-4.	Security Requirements:
-•	Users shall be required to login to the system for access to any function within service.
-•	The system shall send a confirmation E-mail to users to verify their identity.
-•	The system shall restrict users to view only their own orders.
 
 # Constraints
 1.Notification System Implement a notification system to keep users informed about the status of their listings, bids, and donations. This includes notifications for new bids, auction endings, and donation confirmations.
@@ -57,8 +45,10 @@ CharBid is a mobile application that supports charities by using a bidding syste
 2. Continuous Improvement: The CharBid team is assumed to be committed to continuously improving the platform based on user feedback and technological advancements to enhance user experience and maximize the impact on charitable causes.
 
 # Initial Project Plan
-Define project objectives, scope, and success criteria.
-Conduct market research to understand user needs, competitor analysis, and charity partnerships.
-Formulate a project team with roles and responsibilities identified.
-Set up project communication channels and collaboration tools.
+1. Define project objectives, scope, and success criteria.
+2. Conduct market research to understand user needs, competitor analysis, and charity partnerships.
+3. Set up project communication channels and collaboration tools.
+4. Gather detailed requirements through stakeholder interviews, user surveys, and feedback.
+5. Develop the CharBid mobile application according to the design and requirements specifications.
+6. Design the user interface (UI) and user experience (UX) of the mobile application.
 
