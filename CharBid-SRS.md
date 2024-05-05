@@ -1,3 +1,13 @@
+# Table of content:
+1. [Introduction](#Introduction) 
+2. [Actors/ Roles](#Actors/-Roles) 
+3. [Functional Requirements](#Functional-Requirements)
+4. [Quality Attributes](#Quality-Attributes)
+5. [Constraints](#Constraints)
+6. [Assumptions](Assumptions)
+6. 
+
+
 # Introduction 
 CharBid is a mobile application that supports charities by using a bidding system similar to the one we see on ebay.com. CharBid is used to list unused or unwanted items and the money generated from selling these items goes to various charities, this way we recycle our used items and support our local charities with just a few touches on our smartphones.
 
