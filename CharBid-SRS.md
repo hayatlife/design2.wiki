@@ -17,6 +17,9 @@ CharBid is a mobile application that supports charities by using a bidding syste
 1. Donors/Sellers: These are individuals who list their unused or unwanted items on the CharBid platform for auction. They create listings, set starting bids, and manage their auctions.
 2. Bidders/Buyers: These are individuals who participate in auctions by placing bids on listed items. They engage in the bidding process and compete with other users to win items.
 3. Charity Supporters: Users who participate in auctions with the intention of supporting charities. They may bid on items specifically to contribute to a charitable cause.
+# Context digram:
+# Context digram:
+
 # Use case diagram
 ![use](https://github.com/hayatlife/Software-Development/blob/main/sdd2.png)
 
