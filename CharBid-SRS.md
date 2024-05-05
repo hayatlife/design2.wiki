@@ -1,13 +1,15 @@
 # Table of content:
 1. [Introduction](#Introduction) 
 2. [Actors/ Roles](#Actors/-Roles) 
-3. [Functional Requirements](#Functional-Requirements)
-4. [Quality Attributes](#Quality-Attributes)
-5. [Constraints](#Constraints)
-6. [Assumptions](Assumptions)
-7. [System constrains](#System-constrains)
-8. [Use case diagram](#Use-case-diagram)
-9. [Use case spisifaction](#Use-case-spisifaction)
+3. [Context digram](#Context-digram)
+4. [Use case diagram](#Use-case-diagram)
+5. [Use case spisifaction](#Use-case-spisifaction)
+6. [Functional Requirements](#Functional-Requirements)
+7. [Quality Attributes](#Quality-Attributes)
+8. [System constrains](#System-constrains)
+9. [Constraints](#Constraints)
+10. [Assumptions](Assumptions)
+
 
 
 # Introduction 
@@ -18,7 +20,7 @@ CharBid is a mobile application that supports charities by using a bidding syste
 2. Bidders/Buyers: These are individuals who participate in auctions by placing bids on listed items. They engage in the bidding process and compete with other users to win items.
 3. Charity Supporters: Users who participate in auctions with the intention of supporting charities. They may bid on items specifically to contribute to a charitable cause.
 # Context digram:
-# Context digram:
+![](https://github.com/hayatlife/Software-Development/blob/main/Capture.PNG)
 
 # Use case diagram
 ![use](https://github.com/hayatlife/Software-Development/blob/main/sdd2.png)
