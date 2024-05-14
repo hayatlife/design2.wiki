@@ -4,3 +4,13 @@
 ![](https://github.com/hayatlife/Software-Development/blob/main/83750b4d-e41f-49ca-b749-e2cbca528009.jpg)
 # Class Diagram 
 ![class](https://github.com/hayatlife/Software-Development/blob/main/class%20dia.png)
+
+# Prototype
+![](https://github.com/hayatlife/Software-Development/blob/main/s11.jpg)
+
+![](https://github.com/hayatlife/Software-Development/blob/main/ss12.jpg)
+
+![](https://github.com/hayatlife/Software-Development/blob/main/ss14.jpg)
+
+ ![](https://github.com/hayatlife/Software-Development/blob/main/ss15.jpg)
+
