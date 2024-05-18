@@ -13,4 +13,6 @@
 ![](https://github.com/hayatlife/Software-Development/blob/main/ss14.jpg)
 
  ![](https://github.com/hayatlife/Software-Development/blob/main/ss15.jpg)
+# Conceptual Data Model:
 
+![](https://github.com/hayatlife/Software-Development/blob/main/Screenshot%202024-05-18%20214751.png)
