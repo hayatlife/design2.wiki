@@ -76,7 +76,7 @@ CharBid aims to create a seamless and impactful way for individuals to support c
 ![](https://github.com/hayatlife/Software-Development/blob/main/Screenshot%202024-05-19%20195647.png)
 [WireFrameLink](https://www.figma.com/proto/t3Os9ZRGpp7SY5IZh453ch/Untitled?node-id=23-90&t=Urb0kh4dZ2elgZAR-1&scaling=scale-down&page-id=0%3A1)
 # Prototype
-
+![](https://github.com/hayatlife/Software-Development/blob/main/Screenshot%202024-05-19%20200740.png)
 
 # ER digram:
 ![](https://github.com/hayatlife/Software-Development/blob/main/83750b4d-e41f-49ca-b749-e2cbca528009.jpg)
