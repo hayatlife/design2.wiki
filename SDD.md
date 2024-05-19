@@ -9,6 +9,22 @@ CharBid aims to create a seamless and impactful way for individuals to support c
 * Charity Selection and Allocation:Directory of partnered charities for users to choose from.
 * Payment and Fund Transfer: Secure payment processing for winning bids
 
+# 2.System Architecture:
+## Component:
+* User Interface: The front-end part of the application, responsible for interacting with users.
+* Local Storage: Caches data locally for offline access.
+* Network Layer: Manages communication between the mobile client and the API Gateway.
+* Auction Service: Manages item listings, bidding processes, and auction logic.
+* User Service: Handles user authentication, profile management, and activity tracking.
+* Payment Service: Integrates with payment gateways to handle transactions.
+* Charity Service: Manages charity listings and allocation of funds.
+* SQL Database: Stores structured data, such as user profiles, item details, and transaction records.
+* NoSQL Database: Stores unstructured data, such as logs and large datasets.
+* File Storage: Handles file uploads, such as images of items.
+* Payment Gateway: Third-party service for processing payments.
+* Charity APIs: Interfaces with various charity organizations for fund transfers and updates.
+
+
 
 # Sequence Diagram
 ![seq](https://github.com/hayatlife/Software-Development/blob/main/sdd3.png)
