@@ -52,4 +52,24 @@ This guide aims to:
 * People who prioritize sustainable practices and are interested in reducing waste by recycling items.
 * Advocates of environmental conservation looking for platforms that promote eco-friendly actions.
 
+##Prerequisites
+1. Smartphone with Internet Access:
+
+* Users must have a smartphone with internet connectivity to download and use the CharBid application.
+2. Basic Digital Literacy:
+
+* Familiarity with downloading and installing mobile applications from app stores (e.g., Google Play Store, Apple App Store).
+* Basic understanding of how to navigate and use mobile apps, including taking and uploading photos, filling out forms, and making online transactions.
+3. Email Address:
+
+* A valid email address is required for user registration, account verification, and communication purposes.
+4. Payment Method:
+
+* Users need to have access to a secure payment method (e.g., credit card, debit card, digital wallets) to participate in auctions and process transactions.
+5. Willingness to Donate:
+
+* A commitment to listing items for the purpose of supporting charities and a readiness to follow through with the auction process and subsequent donations.
+6. Age Requirement:
+
+* Users should meet the minimum age requirement as per the terms and conditions of the application (usually 18 years or older).
 
