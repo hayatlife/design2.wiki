@@ -30,7 +30,7 @@ CharBid aims to create a seamless and impactful way for individuals to support c
 
 ***
 
-## Architecture Digram:
+# Architecture Digram:
 
 
 ***
