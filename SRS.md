@@ -10,20 +10,31 @@
 9. [Constraints](#Constraints)
 10. [Assumptions](Assumptions)
 
+***
+
 
 
 # Introduction 
 CharBid is a mobile application that supports charities by using a bidding system similar to the one we see on ebay.com. CharBid is used to list unused or unwanted items and the money generated from selling these items goes to various charities, this way we recycle our used items and support our local charities with just a few touches on our smartphones.
 
+***
+
 # Actors/ Roles
 1. Donors/Sellers: These are individuals who list their unused or unwanted items on the CharBid platform for auction. They create listings, set starting bids, and manage their auctions.
 2. Bidders/Buyers: These are individuals who participate in auctions by placing bids on listed items. They engage in the bidding process and compete with other users to win items.
 3. Charity Supporters: Users who participate in auctions with the intention of supporting charities. They may bid on items specifically to contribute to a charitable cause.
+
+***
+
 # Context digram:
 ![](https://github.com/hayatlife/Software-Development/blob/main/Capture.PNG)
 
+***
+
 # Use case diagram
 ![use](https://github.com/hayatlife/Software-Development/blob/main/sdd2.png)
+
+***
 
 # Use case spisifaction:
 ![](https://github.com/hayatlife/Software-Development/blob/main/Screenshot%202024-04-23%20202154.png)
@@ -38,6 +49,8 @@ CharBid is a mobile application that supports charities by using a bidding syste
 
 ![](https://github.com/hayatlife/Software-Development/blob/main/Screenshot%202024-04-23%20195644.png)
 
+
+***
 
 
 
@@ -69,21 +82,29 @@ CharBid is a mobile application that supports charities by using a bidding syste
 11.	Categories:
 •	The system shall allow users to list in which category they would like to sell or buy items.
 
+***
+
 # Quality Attributes
 1. Reliability: The application should be reliable, ensuring that auctions, bids, and donations are processed accurately and without errors
 2. Security: Security is paramount, especially when handling sensitive user information and payment transactions.
 3. Usability: The application should be easy to use and navigate, even for users with minimal technical expertise. Intuitive design, clear instructions, and helpful prompts 
+
+***
 
 # System constrains
 1. Mobile Platform Limitations: CharBid must adhere to the technical limitations and guidelines imposed by mobile platforms 
 2.  Network Connectivity: The application's functionality relies on a stable internet connection for users to list items, place bids, and complete transactions. It must handle scenarios of poor or intermittent connectivity gracefully.
 3. User Experience Constraints: The application's design and functionality should prioritize a seamless and intuitive user experience, minimizing complexity and friction in navigation, listing items, and participating in auctions.
 
+***
+
 # Constraints
 1.Notification System Implement a notification system to keep users informed about the status of their listings, bids, and donations. This includes notifications for new bids, auction endings, and donation confirmations.
 
 2.Charity Verification: Establish a process to verify the authenticity and credibility of charities that will receive donations through the platform. This helps build trust among users and ensures their contributions are going to legitimate causes.
 
+
+***
 
 # Assumptions
 1. Community Support: It is assumed that CharBid will receive support and recognition from the local community for its efforts in promoting sustainability through item recycling and supporting local charities.
