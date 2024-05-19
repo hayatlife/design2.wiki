@@ -24,10 +24,51 @@ CharBid aims to create a seamless and impactful way for individuals to support c
 * Payment Gateway: Third-party service for processing payments.
 * Charity APIs: Interfaces with various charity organizations for fund transfers and updates.
 
+## Architecture Digram:
+
 
 
 # Sequence Diagram
 ![seq](https://github.com/hayatlife/Software-Development/blob/main/sdd3.png)
+## Design patterns and prinsciples:
+
+### Design patterns
+1. MVC (Model-View-Controller) Pattern
+
+* Used in the Mobile Client to separate concerns between the UI (View), business logic (Controller), and data (Model).
+2. Service-Oriented Architecture (SOA)
+
+* Each core functionality is encapsulated within its service (e.g., Auction Service, User Service), promoting reusability and scalability.
+3. Repository Pattern
+
+* Abstracts the data access layer, providing a clean separation between business logic and data access code.
+4. Observer Pattern
+
+* Used for real-time bidding updates where the application can notify users of changes in the auction status.
+5. Adapter Pattern
+
+* Ensures compatibility between the application and various external services/APIs (e.g., Payment Gateway, Charity APIs).
+6. Factory Pattern
+
+* Used to create instances of services, ensuring that the creation logic is centralized and easy to manage.
+### Design Principles:
+1. Single Responsibility Principle (SRP)
+
+* Each class or module in the application has one responsibility, making the codebase easier to maintain and understand.
+2. Open/Closed Principle (OCP)
+
+* Components are open for extension but closed for modification, allowing new functionalities to be added with minimal changes to existing code.
+
+3. Liskov Substitution Principle (LSP)
+
+* Objects of a superclass should be replaceable with objects of a subclass without affecting the correctness of the program
+4. Interface Segregation Principle (ISP)
+
+* Clients should not be forced to depend on interfaces they do not use, promoting smaller and more specific interfaces.
+5. Dependency Inversion Principle (DIP)
+
+* High-level modules should not depend on low-level modules; both should depend on abstractions. This helps in reducing coupling between different parts of the application.
+
 # ER digram:
 ![](https://github.com/hayatlife/Software-Development/blob/main/83750b4d-e41f-49ca-b749-e2cbca528009.jpg)
 # Class Diagram 
