@@ -1,5 +1,7 @@
 # 1.Introduction:
 # 1.1 purpose:
+CharBid aims to create a seamless and impactful way for individuals to support charitable causes by combining the principles of online bidding with the ethos of recycling. By providing a user-friendly platform where people can list and sell their unused or unwanted items, CharBid not only promotes sustainable practices but also channels the proceeds towards various charities. This innovative approach empowers users to contribute to their communities and make a positive difference with minimal effort, simply by leveraging items they no longer need. Ultimately, CharBid strives to foster a culture of giving and environmental responsibility, all through the convenience of a mobile app.
+
 
 # Sequence Diagram
 ![seq](https://github.com/hayatlife/Software-Development/blob/main/sdd3.png)
