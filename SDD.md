@@ -69,11 +69,12 @@ CharBid aims to create a seamless and impactful way for individuals to support c
 
 * High-level modules should not depend on low-level modules; both should depend on abstractions. This helps in reducing coupling between different parts of the application.
 
-# ER digram:
-![](https://github.com/hayatlife/Software-Development/blob/main/83750b4d-e41f-49ca-b749-e2cbca528009.jpg)
 # Class Diagram 
 ![class](https://github.com/hayatlife/Software-Development/blob/main/class%20dia.png)
 
+#WirFrame:
+![](https://github.com/hayatlife/Software-Development/blob/main/Screenshot%202024-05-19%20195647.png)
+[WireFrameLink](https://www.figma.com/proto/t3Os9ZRGpp7SY5IZh453ch/Untitled?node-id=23-90&t=Urb0kh4dZ2elgZAR-1&scaling=scale-down&page-id=0%3A1)
 # Prototype
 ![](https://github.com/hayatlife/Software-Development/blob/main/s11.jpg)
 
@@ -85,3 +86,6 @@ CharBid aims to create a seamless and impactful way for individuals to support c
 # Conceptual Data Model:
 
 ![](https://github.com/hayatlife/Software-Development/blob/main/Screenshot%202024-05-18%20214751.png)
+
+# ER digram:
+![](https://github.com/hayatlife/Software-Development/blob/main/83750b4d-e41f-49ca-b749-e2cbca528009.jpg)
