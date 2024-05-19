@@ -1,3 +1,6 @@
+# 1.Introduction:
+# 1.1 purpose:
+
 # Sequence Diagram
 ![seq](https://github.com/hayatlife/Software-Development/blob/main/sdd3.png)
 # ER digram:
