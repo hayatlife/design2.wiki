@@ -32,6 +32,7 @@ CharBid aims to create a seamless and impactful way for individuals to support c
 
 # Architecture Digram:
 
+![](https://github.com/hayatlife/Software-Development/blob/main/Screenshot%202024-05-20%20192946.png)
 
 ***
 
