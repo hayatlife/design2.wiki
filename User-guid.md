@@ -32,8 +32,8 @@ This guide aims to:
 
 * Support Continuous Engagement: Highlight features that keep users engaged, such as notifications, updates on auction status, and reports on the impact of their donations.
 
-#Target Audience and Prerequisites
-##Target Audience
+# Target Audience and Prerequisites
+
 1. Individuals with Unused Items:
 
 * People who have unused or unwanted items at home and are looking for a convenient way to recycle them.
