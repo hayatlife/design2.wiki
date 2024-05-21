@@ -2,15 +2,6 @@
 CharBid is an innovative mobile application designed to support charitable organizations through a user-friendly bidding system. Mirroring the familiar auction format seen on platforms like eBay, CharBid allows users to list their unused or unwanted items for auction. The proceeds from these sales are directed to various charities, providing a seamless way for individuals to contribute to meaningful causes.
 
 The primary objective of CharBid is twofold: promoting environmental sustainability by encouraging the recycling of goods and facilitating charitable donations. Users can easily create listings by uploading photos and descriptions of items they no longer need, setting starting bids, and choosing their preferred charities. Through an intuitive interface, users can participate in real-time bidding, track the progress of their auctions, and manage their contributions efficiently.
-
-Key features of CharBid include:
-
-* User Registration and Profile Management: Secure sign-up and login processes, along with personalized profiles that track donation history and bidding activity.
-* Item Listing and Auction Management: Simple tools for creating and managing auction listings, complete with real-time updates and notifications.
-* Charity Selection: A directory of partnered charities, allowing users to select and allocate funds to their chosen organizations.
-* Payment Processing: Secure integration with payment gateways to handle transactions seamlessly.
-* Sustainability Promotion: Educational content and features that highlight the environmental benefits of recycling and donating items.
-
 ***
 
 # purpose of the user guide:
