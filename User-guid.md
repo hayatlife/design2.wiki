@@ -133,7 +133,7 @@ This guide aims to:
 
 ![](https://github.com/hayatlife/Software-Development/blob/main/ss14.jpg?raw=true)
 
-4.forth interface 
+4. forth interface 
 
 * In the last interface, we have four boxes, the first to write the name of the product you intend to purchase, in the second box whether the customer has comments about the product, in the third box to specify the classification, in the fourth box to write the place to which the product will be delivered, and in the last box the nominated price for the piece, which is the box on which the program is based. In addition to the same list at the bottom of the interface
 
@@ -146,7 +146,7 @@ This guide aims to:
 
 ***
 
-#Explanation of data input methods:
+# Explanation of data input methods:
 * Data is entered through the boxes located in each interface, such as the password, email, or when creating the account, in addition to, for example, the place to which the product will be delivered.
 
 ![](https://github.com/hayatlife/Software-Development/blob/main/Screenshot%202024-05-19%20225858.png)
@@ -157,12 +157,12 @@ This guide aims to:
 
 ***
 
-#Details on exporting or saving data:
+# Details on exporting or saving data:
 * The login data will be saved the first time you log in, so that every time you log in to the program, you log in automatically.
 
 ***
 
-#Common issues and solutions:
+# Common issues and solutions:
 
 #### Issue 1: Difficulty Registering or Logging In
 **Solution:**
